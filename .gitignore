@@ -1,0 +1,18 @@
+# Environnements virtuels
+ctf_armee_air_2026/
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Divers
+.env
+.DS_Store
+*.log
