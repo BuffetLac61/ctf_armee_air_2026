@@ -1,0 +1,80 @@
+{
+  "schema": "deploy-manifest/1.2",
+  "batch_id": "dep-2026-1107-A",
+  "built_at": "2026-11-06T21:14:06Z",
+  "build_id": "b-20261106-1174",
+  "signature": {
+    "key_id": "0x7B31C0AE",
+    "signed_by": "build-pipeline@segment-sol.aae",
+    "signed_at": "2026-11-06T21:14:31Z",
+    "value": "LS0tLS1CRUdJTiBTSUdOQVRVUkUtLS0tLQpNYW5pZmVzdGUgZGUgZGVwbG9pZW1lbnQgc2lnbmUgcGFyIGxhIGNoYWluZSBkZSBidWlsZC4KLS0tLS1FTkQgU0lHTkFUVVJFLS0tLS0K"
+  },
+  "packages": [
+    {
+      "name": "update-SAT-ALPHA-1-4.7.2.tar.gz",
+      "target": "SAT-ALPHA-1",
+      "revision": "4.7.2",
+      "size_bytes": 1584,
+      "digest": {
+        "algorithm": "sha256",
+        "value": "6db4ee8e7de7a4e6dec87df765af9eeb32704548e0d032a02a6c77fe9c0e4ea8"
+      },
+      "deploy_window": "2026-11-07T01:02:00Z"
+    },
+    {
+      "name": "update-SAT-ALPHA-2-4.7.2.tar.gz",
+      "target": "SAT-ALPHA-2",
+      "revision": "4.7.2",
+      "size_bytes": 2100,
+      "digest": {
+        "algorithm": "sha256",
+        "value": "4588cae87e98dcd0f5c9ce969e7724a0e56de35759cf3a70a1d34238ef194f50"
+      },
+      "deploy_window": "2026-11-07T01:38:00Z"
+    },
+    {
+      "name": "update-SAT-ALPHA-3-4.7.2.tar.gz",
+      "target": "SAT-ALPHA-3",
+      "revision": "4.7.2",
+      "size_bytes": 2943,
+      "digest": {
+        "algorithm": "sha256",
+        "value": "9310f4c26ef83e56fd569ab8e3afd9e6cc959e6b9037d2a389ead0abada0bff8"
+      },
+      "deploy_window": "2026-11-07T02:14:00Z"
+    },
+    {
+      "name": "update-SAT-DELTA-1-3.9.4.tar.gz",
+      "target": "SAT-DELTA-1",
+      "revision": "3.9.4",
+      "size_bytes": 1725,
+      "digest": {
+        "algorithm": "sha256",
+        "value": "bb99afaee94d8603a9cc69a4cebd9299922fd158c7c10af873e2c516d4314892"
+      },
+      "deploy_window": "2026-11-07T03:06:00Z"
+    },
+    {
+      "name": "update-SAT-DELTA-2-3.9.4.tar.gz",
+      "target": "SAT-DELTA-2",
+      "revision": "3.9.4",
+      "size_bytes": 1581,
+      "digest": {
+        "algorithm": "sha256",
+        "value": "4381ed24ef1f27c3274f5327f9aff9dc36e21da805e25fd265766005ef22d44d"
+      },
+      "deploy_window": "2026-11-07T03:41:00Z"
+    },
+    {
+      "name": "update-GS-NORD-2.1.0.tar.gz",
+      "target": "GS-NORD",
+      "revision": "2.1.0",
+      "size_bytes": 1414,
+      "digest": {
+        "algorithm": "sha256",
+        "value": "5efadcd38c59c2b157ceef3159882a1cd2a556655d2a3c2e765303212004bd0a"
+      },
+      "deploy_window": "2026-11-07T05:12:00Z"
+    }
+  ]
+}

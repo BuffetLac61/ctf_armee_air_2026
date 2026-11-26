@@ -1,0 +1,8 @@
+{
+  "package": "update-SAT-ALPHA-3-4.7.2",
+  "component": "ground-segment/telecommand-uplink",
+  "target": "SAT-ALPHA-3",
+  "revision": "4.7.2",
+  "entrypoint": "tcuplink.handler:handle",
+  "requires_revision": "4.7.1"
+}
